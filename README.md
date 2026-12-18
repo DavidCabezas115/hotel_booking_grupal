@@ -91,5 +91,4 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy y statsmodels.
 
 ## Referencias
 
-- Antonio, N., de Almeida, A. y Nunes, L. (2019). Hotel booking demand datasets. *Data in Brief*, 22, 41-49.
-- Mostipak, J. (2020). *Hotel booking demand* [Conjunto de datos]. Kaggle. https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
+- Mostipak, J. (2020). *Hotel booking demand*. Kaggle. https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
