@@ -59,7 +59,7 @@ Requiere Python 3 y Jupyter.
 
 ```bash
 # 1. Clonar el repositorio
-git clone <URL-DEL-REPOSITORIO>
+git clone https://github.com/DavidCabezas115/hotel_booking_grupal.git
 cd trabajo_grupal_eda
 
 # 2. Crear y activar un entorno virtual
